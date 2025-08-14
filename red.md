@@ -1,1 +1,1 @@
-<img src="/images/red.pdf" align="center" alt="red">
+![Alt attribute text Here](images/red.pdf)
