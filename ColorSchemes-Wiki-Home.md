@@ -3,6 +3,8 @@
 <i>Copyright 2025 Ethan Dintzner</i>
 
 
+Welcome 
+
 
 [[test page link|test page: color schemes wiki]]
 
