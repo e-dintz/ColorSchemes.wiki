@@ -1,0 +1,1 @@
+<img src="/images/red.pdf" align="center" alt="red">
