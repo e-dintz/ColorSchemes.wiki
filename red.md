@@ -1,1 +1,1 @@
-![Alt attribute text Here](images/red.pdf)
+![Alt attribute text Here](images/custom_colorblindness.png)
