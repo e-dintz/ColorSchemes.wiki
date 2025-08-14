@@ -1,5 +1,5 @@
 ### A package for aesthetically pleasing and colorblindness-friendly color schemes
-\hline
+<hr>
 
 <i>Copyright 2025 Ethan Dintzner</i>
 
