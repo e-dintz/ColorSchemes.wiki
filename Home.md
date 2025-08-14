@@ -22,6 +22,7 @@ In this Wiki, we have included a full list of the color schemes built into the p
 * [[pink|pink]]
 * [[brown|brown]]
 * [[grey|grey]]
+* [[all|all]]
 
 ### Source code for exploring hues
 If you would like to run a code locally to explore the pallets by hue (as opposed to the inbuilt function that displays 16 random schemes <tt>ColorSchemes.display_schemes()</tt>), you can use this source code to reproduce all the plots in the wiki:
