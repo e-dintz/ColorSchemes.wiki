@@ -1,3 +1,3 @@
 Welcome to the ColorSchemes wiki!
 
-[[Link Text|WikiPage]]
+[[test page link|test page: color schemes wiki]]
