@@ -7,21 +7,21 @@ Welcome to the Wiki page for <tt>ColorSchemes</tt>! <tt>ColorSchemes</tt> is a c
 In this Wiki, we have included a full list of the color schemes built into the package sorted by primary hue (e.g., <tt>red</tt>, <tt>blue_violet</tt>, <tt>brown</tt>,...). It can serve as a reference for you if you are trying to choose a scheme for your own project. 
 
 ## Contents
-* [[test page link|red]]
-* [[test page link|red_orange]]
-* [[test page link|orange]]
-* [[test page link|orange_yellow]]
-* [[test page link|yellow]]
-* [[test page link|yellow_green]]
-* [[test page link|green]]
-* [[test page link|green_blue]]
-* [[test page link|blue]]
-* [[test page link|blue_violet]]
-* [[test page link|violet]]
-* [[test page link|violet_red]]
-* [[test page link|pink]]
-* [[test page link|brown]]
-* [[test page link|grey]]
+* [[red|red]]
+* [[red_orange |red_orange]]
+* [[orange|orange]]
+* [[orange_yellow|orange_yellow]]
+* [[yellow|yellow]]
+* [[yellow_green|yellow_green]]
+* [[green|green]]
+* [[green_blue|green_blue]]
+* [[blue|blue]]
+* [[blue_violet|blue_violet]]
+* [[violet|violet]]
+* [[violet_red|violet_red]]
+* [[pink|pink]]
+* [[brown|brown]]
+* [[grey|grey]]
 
 ### Source code for exploring hues
 If you would like to run a code locally to explore the pallets by hue (as opposed to the inbuilt function that displays 16 random schemes <tt>ColorSchemes.display_schemes()</tt>), you can use this source code to reproduce all the plots in the wiki:
